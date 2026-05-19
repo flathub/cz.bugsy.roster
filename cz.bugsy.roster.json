@@ -45,8 +45,8 @@
                 {
                     "type": "git",
                     "url": "https://git.bugsy.cz/beval/roster.git",
-                    "tag": "v0.9.2",
-                    "commit": "b8338be28322d9ff5e555c71524dff3c4a1d487e"
+                    "tag": "v0.9.3",
+                    "commit": "7620041a5e8e50f98da74daac8a87523b79eddeb"
                 }
             ]
         }
