@@ -1,7 +1,7 @@
 {
     "id": "cz.bugsy.roster",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "49",
+    "runtime-version": "50",
     "sdk": "org.gnome.Sdk",
     "command": "roster",
     "finish-args": [
@@ -24,6 +24,20 @@
     ],
     "modules": [
         {
+            "name": "python3-pyyaml",
+            "buildsystem": "simple",
+            "build-commands": [
+                "pip3 install --no-deps --no-build-isolation --prefix=/app pyyaml-6.0.3.tar.gz"
+            ],
+            "sources": [
+                {
+                    "type": "file",
+                    "url": "https://files.pythonhosted.org/packages/source/P/PyYAML/pyyaml-6.0.3.tar.gz",
+                    "sha256": "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+                }
+            ]
+        },
+        {
             "name": "roster",
             "builddir": true,
             "buildsystem": "meson",
@@ -31,8 +45,12 @@
                 {
                     "type": "git",
                     "url": "https://git.bugsy.cz/beval/roster.git",
-                    "tag": "v0.8.2"
+                    "tag": "v0.11.0",
+                    "commit": "90bb11e56a1bfd5941186b8b684dfaea677f933f"
                 }
+            ],
+            "config-opts": [
+                "--libdir=lib"
             ]
         }
     ]
