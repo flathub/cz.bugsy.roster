@@ -11,17 +11,6 @@
         "--device=dri",
         "--socket=wayland"
     ],
-    "cleanup": [
-        "/include",
-        "/lib/pkgconfig",
-        "/man",
-        "/share/doc",
-        "/share/gtk-doc",
-        "/share/man",
-        "/share/pkgconfig",
-        "*.la",
-        "*.a"
-    ],
     "modules": [
         {
             "name": "python3-pyyaml",
@@ -39,7 +28,6 @@
         },
         {
             "name": "roster",
-            "builddir": true,
             "buildsystem": "meson",
             "sources": [
                 {
@@ -48,9 +36,6 @@
                     "tag": "v0.11.0",
                     "commit": "90bb11e56a1bfd5941186b8b684dfaea677f933f"
                 }
-            ],
-            "config-opts": [
-                "--libdir=lib"
             ]
         }
     ]
